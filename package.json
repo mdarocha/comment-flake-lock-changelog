@@ -11,7 +11,7 @@
     "lint:fix": "eslint --fix"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "6.0.3",
     "@types/bun": "latest",
     "eslint": "9.39.5",
     "eslint-plugin-github": "6.1.2",
