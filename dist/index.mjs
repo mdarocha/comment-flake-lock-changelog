@@ -26291,7 +26291,7 @@ import * as os5 from "os";
 import * as path7 from "path";
 import assert3 from "assert";
 
-// node_modules/@actions/glob/node_modules/minimatch/node_modules/brace-expansion/node_modules/balanced-match/dist/esm/index.js
+// node_modules/balanced-match/dist/esm/index.js
 var balanced = (a, b, str) => {
   const ma = a instanceof RegExp ? maybeMatch(a, str) : a;
   const mb = b instanceof RegExp ? maybeMatch(b, str) : b;
@@ -26344,7 +26344,7 @@ var range = (a, b, str) => {
   return result;
 };
 
-// node_modules/@actions/glob/node_modules/minimatch/node_modules/brace-expansion/dist/esm/index.js
+// node_modules/brace-expansion/dist/esm/index.js
 var escSlash = "\x00SLASH" + Math.random() + "\x00";
 var escOpen = "\x00OPEN" + Math.random() + "\x00";
 var escClose = "\x00CLOSE" + Math.random() + "\x00";
