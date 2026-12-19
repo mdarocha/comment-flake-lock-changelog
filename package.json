@@ -11,11 +11,11 @@
     "lint:fix": "eslint --fix"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/bun": "latest",
     "eslint": "9.39.5",
     "eslint-plugin-github": "6.1.2",
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   },
   "peerDependencies": {
     "typescript": "5.7.3"
@@ -24,7 +24,7 @@
     "@actions/cache": "6.3.0",
     "@actions/core": "3.0.1",
     "@actions/github": "9.1.1",
-    "baseline-browser-mapping": "2.11.42",
-    "caniuse-lite": "1.0.30001830"
+    "baseline-browser-mapping": "2.11.44",
+    "caniuse-lite": "1.0.30001833"
   }
 }
