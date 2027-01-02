@@ -17,6 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: mdarocha/nix-magic-setup@v2.2.0
+      - uses: mdarocha/nix-magic-setup@v2.3.0
 
       - run: devenv test
